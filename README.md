@@ -147,7 +147,7 @@
     </ul>
   </nav>  <section class="hero">
     <h2>Automotive  Visuals</h2>
-    <p>Capturing moments at car meets & events</p>
+    <p>Capturing moments at car events</p>
   </section>  <section class="preview">
     <h3></h3>
     <div class="grid">
