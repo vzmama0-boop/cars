@@ -2,88 +2,115 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Zema's | Automotive Visuals</title>
   <style>
-    :root {
-      --black: #0F0F0F;
-      --brown: #6B4F3F;
-      --soft-brown: #A0785A;
-      --off-white: #EDE6DF;
+    :root{
+      --black:#0F0F0F; --brown:#6B4F3F; --soft-brown:#A0785A; --off-white:#EDE6DF;
+      --radius:20px;
     }
-    * { margin:0; padding:0; box-sizing:border-box; font-family:"Helvetica Neue", Arial, sans-serif; }
-    html{ scroll-behavior:smooth; }
-    body { background-color: var(--black); color: var(--off-white); line-height:1.6; }
+    *{margin:0;padding:0;box-sizing:border-box;font-family:"Helvetica Neue",Arial,sans-serif}
+    html{scroll-behavior:smooth}
+    body{background:var(--black);color:var(--off-white);line-height:1.6;overflow-x:hidden}
+    img{max-width:100%;display:block}
+    a{-webkit-tap-highlight-color:transparent}
 
-    /* NAVBAR - dulu h1 kosong */
-    nav {
-      position:sticky; top:0; z-index:50;
-      display:flex; justify-content:space-between; align-items:center;
-      padding:14px 20px; background:rgba(15,15,15,.9); backdrop-filter:blur(10px);
-      border-bottom:1px solid rgba(160,120,90,0.3);
+    /* ===== NAV - PHONE FRIENDLY ===== */
+    nav{
+      position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;
+      padding:14px 16px;background:rgba(15,15,15,.92);backdrop-filter:blur(12px);
+      border-bottom:1px solid rgba(160,120,90,.3);
+      /* untuk phone ada notch */
+      padding-top:calc(14px + env(safe-area-inset-top));
     }
-    nav h1 { color:var(--off-white); font-size:20px; letter-spacing:1px; }
-    nav h1 span{ color:var(--soft-brown); }
-    nav ul { list-style:none; display:flex; gap:28px; align-items:center; }
-    nav a { text-decoration:none; color:var(--off-white); font-size:14px; transition:.3s; }
-    nav a:hover { color:var(--soft-brown); }
-    .btn-nav{ background:var(--off-white); color:#111!important; padding:8px 16px; border-radius:999px; font-weight:700; }
+    nav h1{font-size:19px;letter-spacing:1px;white-space:nowrap}
+    nav h1 span{color:var(--soft-brown)}
+    /* Desktop link */
+    .nav-links{display:flex;gap:22px;align-items:center;list-style:none}
+    .nav-links a{text-decoration:none;color:var(--off-white);font-size:14px}
+    .btn-nav{background:var(--off-white);color:#111!important;padding:9px 16px;border-radius:999px;font-weight:700;white-space:nowrap}
+    /* Hamburger - cuma keluar kat phone */
+    #menuBtn{display:none;background:none;border:1px solid #444;color:#fff;font-size:22px;width:42px;height:42px;border-radius:10px;cursor:pointer}
+    .mobile-menu{display:none;flex-direction:column;gap:0;background:#161616;border-bottom:1px solid #333}
+    .mobile-menu.open{display:flex}
+    .mobile-menu a{padding:16px 20px;text-decoration:none;color:#fff;border-bottom:1px solid #222;font-size:15px}
 
-    /* HERO - dulu kosong hitam, sekarang ada gambar */
-    .hero {
-      min-height:88vh; display:flex; flex-direction:column; justify-content:flex-end; align-items:flex-start;
-      text-align:left; padding:0 20px 56px; position:relative; overflow:hidden;
+    /* ===== HERO - AUTO IKUT SCREEN ===== */
+    .hero{
+      min-height:88svh; /* svh = ikut tinggi phone sebenar, tak kena potong address bar */
+      display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;
+      padding:0 20px 40px;position:relative;overflow:hidden;
       background:url('one.jpg') center/cover no-repeat;
     }
-    .hero::after{ content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,.1) 0%, rgba(0,0,0,.35) 45%, #0F0F0F 100%); }
-    .hero > *{ position:relative; z-index:2; }
-    .hero small{ letter-spacing:4px; color:var(--soft-brown); font-weight:700; font-size:12px; }
-    .hero h2 { font-size:clamp(38px,7vw,72px); letter-spacing:6px; color:#fff; line-height:.95; margin:12px 0; }
-    .hero p { font-size:16px; opacity:.9; max-width:520px; }
-    .hero-btns{ display:flex; gap:12px; margin-top:22px; flex-wrap:wrap; }
-    .btn{ padding:13px 24px; border-radius:999px; font-weight:700; font-size:14px; text-decoration:none; display:inline-block; }
-    .btn-light{ background:var(--off-white); color:#111; }
-    .btn-ghost{ border:1px solid rgba(255,255,255,.6); color:#fff; }
+    .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 0%,rgba(0,0,0,.35) 45%,#0F0F0F 100%)}
+    .hero>*{position:relative;z-index:2}
+    .hero small{letter-spacing:3px;color:var(--soft-brown);font-weight:700;font-size:11px}
+    .hero h2{font-size:clamp(38px,10vw,72px);letter-spacing:3px;color:#fff;line-height:.95;margin:12px 0}
+    .hero p{font-size:clamp(14px,3.5vw,16px);opacity:.9;max-width:520px}
+    .hero-btns{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap;width:100%}
+    .btn{padding:14px 22px;border-radius:999px;font-weight:700;font-size:14px;text-decoration:none;display:inline-flex;justify-content:center;align-items:center;min-height:48px} /* 48px = senang tekan kat phone */
+    .btn-light{background:var(--off-white);color:#111}
+    .btn-ghost{border:1px solid rgba(255,255,255,.6);color:#fff}
 
-    /* ABOUT - dulu page lain, sekarang dalam 1 page, senang */
-    .about{ max-width:1100px; margin:0 auto; padding:60px 20px 10px; }
-    .about-card{ display:grid; grid-template-columns:1.1fr .9fr; background:#1a1a1a; border:1px solid rgba(160,120,90,.3); border-radius:24px; overflow:hidden; }
-    .about-text{ padding:38px 34px; }
-    .about-text small{ letter-spacing:3px; color:var(--soft-brown); font-weight:800; font-size:12px; }
-    .about-text h3{ font-size:32px; margin:10px 0; line-height:1.1; }
-    .about-text p{ color:#c9c0b8; margin-top:10px; }
-    .about-card img{ width:100%; height:100%; object-fit:cover; min-height:280px; }
+    /* ===== ABOUT ===== */
+    .about{max-width:1100px;margin:0 auto;padding:44px 16px 8px}
+    .about-card{display:grid;grid-template-columns:1.1fr .9fr;background:#1a1a1a;border:1px solid rgba(160,120,90,.3);border-radius:24px;overflow:hidden}
+    .about-text{padding:32px 28px}
+    .about-text small{letter-spacing:3px;color:var(--soft-brown);font-weight:800;font-size:12px}
+    .about-text h3{font-size:clamp(26px,6vw,32px);margin:10px 0;line-height:1.1}
+    .about-text p{color:#c9c0b8;margin-top:10px;font-size:15px}
+    .about-card img{width:100%;height:100%;object-fit:cover;min-height:260px}
 
-    /* PREVIEW / GALLERY - dulu caption kosong */
-    .preview { padding:56px 20px 30px; max-width:1100px; margin:auto; }
-    .preview h3 { color:var(--soft-brown); margin-bottom:6px; letter-spacing:2px; font-size:14px; }
-    .preview h2{ font-size:32px; margin-bottom:20px; }
-    .filters{ display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px; }
-    .filters button{ background:#1a1a1a; border:1px solid #333; color:#ccc; padding:8px 16px; border-radius:999px; cursor:pointer; }
-    .filters button.active{ background:var(--off-white); color:#111; border-color:var(--off-white); }
-    .grid { display:grid; grid-template-columns:repeat(2,1fr); gap:18px; }
-    .grid div { background-color:#1a1a1a; height:280px; position:relative; overflow:hidden; border-radius:18px; border:1px solid rgba(160,120,90,0.25); cursor:pointer; }
-    .grid div:hover{ transform:scale(1.02); }
-    .grid img{ width:100%; height:100%; object-fit:cover; display:block; transition:.5s; }
-    .grid div:hover img{ transform:scale(1.07); }
-    .grid span { position:absolute; bottom:0; left:0; right:0; padding:44px 16px 14px; font-size:13px; color:#fff; letter-spacing:1px; background:linear-gradient(transparent, rgba(0,0,0,.85)); }
-    .grid span b{ display:block; font-size:15px; }
+    /* ===== GALLERY ===== */
+    .preview{padding:48px 16px 24px;max-width:1100px;margin:auto}
+    .preview h3{color:var(--soft-brown);letter-spacing:2px;font-size:13px}
+    .preview h2{font-size:clamp(26px,6vw,32px);margin:4px 0 16px}
+    .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+    .filters button{background:#1a1a1a;border:1px solid #333;color:#ccc;padding:10px 16px;border-radius:999px;cursor:pointer;min-height:42px;font-size:14px}
+    .filters button.active{background:var(--off-white);color:#111;border-color:var(--off-white)}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    .grid div{background:#1a1a1a;aspect-ratio:4/3;position:relative;overflow:hidden;border-radius:18px;border:1px solid rgba(160,120,90,.25);cursor:pointer}
+    .grid img{width:100%;height:100%;object-fit:cover;transition:.5s}
+    .grid div:active img{transform:scale(1.05)}
+    .grid span{position:absolute;bottom:0;left:0;right:0;padding:44px 14px 12px;font-size:12px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.85))}
+    .grid span b{display:block;font-size:14px}
 
-    /* FOOTER - dulu dalam grid, sekarang kat luar */
-    footer { padding:28px 20px; border-top:1px solid rgba(160,120,90,0.3); text-align:center; font-size:12px; opacity:.7; line-height:1.8; }
+    footer{padding:26px 16px calc(26px + env(safe-area-inset-bottom));border-top:1px solid rgba(160,120,90,.3);text-align:center;font-size:12px;opacity:.7;line-height:1.8}
 
-    /* LIGHTBOX */
-    #lightbox{ position:fixed; inset:0; background:rgba(0,0,0,.92); display:none; align-items:center; justify-content:center; z-index:99; padding:20px; }
-    #lightbox.open{ display:flex; }
-    #lightbox img{ max-width:90vw; max-height:82vh; border-radius:16px; object-fit:contain; }
-    #lightbox span{ position:absolute; top:16px; right:22px; font-size:34px; cursor:pointer; color:#fff; }
+    /* LIGHTBOX - ikut phone */
+    #lightbox{position:fixed;inset:0;background:rgba(0,0,0,.94);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+    #lightbox.open{display:flex}
+    #lightbox img{max-width:100%;max-height:85svh;border-radius:14px;object-fit:contain}
+    #lightbox span{position:absolute;top:12px;right:18px;font-size:36px;cursor:pointer;color:#fff;width:48px;height:48px;display:flex;align-items:center;justify-content:center}
 
-    @media (max-width:768px){
-      .grid{ grid-template-columns:1fr; }
-      .grid div{ height:240px; }
-      .about-card{ grid-template-columns:1fr; }
-      nav ul{ gap:16px; }
-      .hero{ min-height:80vh; }
+    /* ===== 📱 PHONE (bawah 640px) ===== */
+    @media(max-width:640px){
+      #menuBtn{display:block}
+      .nav-links{display:none}
+      .hero{padding:0 16px 32px;min-height:82svh;background-position:center 30%}
+      .hero-btns .btn{flex:1;padding:14px 10px;font-size:13px}
+      .about-card{grid-template-columns:1fr}
+      .about-card img{min-height:220px;max-height:260px}
+      .grid{grid-template-columns:1fr;gap:12px}
+      .grid div{aspect-ratio:16/10;border-radius:16px}
+      .filters{overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px;-webkit-overflow-scrolling:touch}
+      .filters button{flex-shrink:0}
+      .preview{padding-top:36px}
+    }
+
+    /* ===== 💻 TABLET (641px - 1024px) ===== */
+    @media(min-width:641px) and (max-width:1024px){
+      .hero{padding:0 32px 48px}
+      .about,.preview{padding-left:32px;padding-right:32px}
+      .grid{grid-template-columns:repeat(2,1fr)}
+    }
+
+    /* ===== 🖥️ LAPTOP / PC (atas 1025px) ===== */
+    @media(min-width:1025px){
+      .grid div:hover{transform:scale(1.02)}
+      .grid div:hover img{transform:scale(1.07)}
+      .hero{padding-left:5%;padding-right:5%}
+      nav{padding-left:5%;padding-right:5%}
     }
   </style>
 </head>
@@ -91,88 +118,21 @@
 
   <nav>
     <h1>Zema's <span>•</span></h1>
-    <ul>
+    <ul class="nav-links">
       <li><a href="#gallery">Gallery</a></li>
       <li><a href="#about">About</a></li>
       <li><a class="btn-nav" href="#gallery">View Work ↓</a></li>
     </ul>
+    <button id="menuBtn" onclick="toggleMenu()">☰</button>
   </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#gallery" onclick="toggleMenu()">Gallery</a>
+    <a href="#about" onclick="toggleMenu()">About</a>
+    <a href="#gallery" onclick="toggleMenu()">View Work ↓</a>
+  </div>
 
   <section class="hero">
     <small>✦ SEPANG • JDM • TRACK DAY • CAR EVENTS</small>
     <h2>Automotive<br>Visuals</h2>
-    <p>Capturing moments at car events — from Sepang to night meets.</p>
-    <div class="hero-btns">
-      <a class="btn btn-light" href="#gallery">View Gallery ↓</a>
-      <a class="btn btn-ghost" href="#about">About Me</a>
-    </div>
-  </section>
-
-  <section class="about" id="about">
-    <div class="about-card">
-      <div class="about-text">
-        <small>ABOUT ME</small>
-        <h3>Hi, I am Zema.</h3>
-        <p>I enjoy car culture and created this platform to share automotive experiences and events with others who appreciate it.</p>
-        <p>All shots by me unless stated.</p>
-      </div>
-      <!-- Gambar About - guna gambar kau yang paling lawa -->
-      <img src="event.jpg" alt="Zema at car event">
-    </div>
-  </section>
-
-  <section class="preview" id="gallery">
-    <h3>GALLERY</h3>
-    <h2>Zema's Gallery</h2>
-
-    <div class="filters">
-      <button class="active" onclick="filterGallery('all',this)">All</button>
-      <button onclick="filterGallery('sepang',this)">Sepang</button>
-      <button onclick="filterGallery('jdm',this)">JDM</button>
-      <button onclick="filterGallery('supercar',this)">Supercar</button>
-    </div>
-
-    <div class="grid">
-      <div data-cat="sepang">
-        <img src="moto.jpg" alt="Car meet">
-        <span><b>MotoGP / Sepang</b>Track Day • Sepang Circuit</span>
-      </div>
-      <div data-cat="supercar">
-        <img src="one.jpg" alt="Car meet">
-        <span><b>【entity-McLaren¦canonical_name=McLaren】 on Track</b>Supercar • Sepang</span>
-      </div>
-      <div data-cat="sepang">
-        <img src="f1.jpg" alt="Details">
-        <span><b>F1 / Open Wheel</b>Race Day • Sepang</span>
-      </div>
-      <div data-cat="jdm">
-        <img src="event.jpg" alt="Event">
-        <span><b>Night Meet / JDM</b>Car Event • Malaysia</span>
-      </div>
-    </div>
-  </section>
-
-  <footer>
-    © 2026 Zema — All shots by me unless stated<br>
-    Built with passion in Malaysia
-  </footer>
-
-  <div id="lightbox" onclick="this.classList.remove('open')"><span>×</span><img id="lbImg"></div>
-
-<script>
-document.querySelectorAll('.grid div').forEach(item=>{
-  item.addEventListener('click',()=>{
-    document.getElementById('lbImg').src = item.querySelector('img').src;
-    document.getElementById('lightbox').classList.add('open');
-  });
-});
-function filterGallery(cat,btn){
-  document.querySelectorAll('.filters button').forEach(b=>b.classList.remove('active'));
-  btn.classList.add('active');
-  document.querySelectorAll('.grid div').forEach(item=>{
-    item.style.display = (cat==='all' || item.dataset.cat===cat) ? 'block' : 'none';
-  });
-}
-</script>
-</body>
-</html>
+    <p>Capturing moments at car events</p>
+    
