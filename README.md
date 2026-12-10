@@ -152,6 +152,10 @@
     <h3></h3>
     <div class="grid">
   <div>
+    <img src="moto.jpg" alt="Car meet">
+    <span></span>
+  </div>
+  <div>
     <img src="one.jpg" alt="Car meet">
     <span></span>
   </div>
