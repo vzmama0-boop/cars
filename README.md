@@ -88,7 +88,7 @@ footer{text-align:center;padding:24px 16px;color:#888;font-size:12px;border-top:
 <p>I enjoy car culture and created this platform to share automotive experiences and events with others who appreciate it.</p>
 <p>All shots by me unless stated.</p>
 </div>
-<img src="ulu.jpg" alt="">
+<img src="comei.jpg" alt="">
 </div>
 </section>
 
@@ -99,7 +99,7 @@ footer{text-align:center;padding:24px 16px;color:#888;font-size:12px;border-top:
 <div><img src="moto.jpg" alt=""></div>
 <div><img src="240z.jpg" alt=""></div>
 <div><img src="letops.jpg" alt=""></div>
-<div><img src="yea.jpg" alt=""></div>
+<div><img src="hya.jpg" alt=""></div>
 </div>
 <div class="view-full"><a href="https://vzmama0-boop.github.io/_/">View Full Gallery →</a></div>
 </section>
