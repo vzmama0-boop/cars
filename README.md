@@ -97,7 +97,7 @@ footer{text-align:center;padding:24px 16px;color:#888;font-size:12px;border-top:
 <h2>A Glimpse of My Gallery</h2>
 <div class="grid">
 <div><img src="moto.jpg" alt=""></div>
-<div><img src="one.jpg" alt=""></div>
+<div><img src="240z.jpg" alt=""></div>
 <div><img src="f1.jpg" alt=""></div>
 <div><img src="event.jpg" alt=""></div>
 </div>
