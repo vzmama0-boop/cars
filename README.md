@@ -99,7 +99,7 @@ footer{text-align:center;padding:24px 16px;color:#888;font-size:12px;border-top:
 <div><img src="moto.jpg" alt=""></div>
 <div><img src="240z.jpg" alt=""></div>
 <div><img src="letops.jpg" alt=""></div>
-<div><img src="event.jpg" alt=""></div>
+<div><img src="who.jpg" alt=""></div>
 </div>
 <div class="view-full"><a href="https://vzmama0-boop.github.io/_/">View Full Gallery →</a></div>
 </section>
