@@ -67,7 +67,6 @@ footer{text-align:center;padding:24px 16px;color:#888;font-size:12px;border-top:
 <button id="menuBtn" onclick="toggleMenu()">☰</button>
 </nav>
 <div class="mobile-menu" id="mobileMenu">
-<a href="#about" onclick="toggleMenu()">About</a>
 <a href="#preview" onclick="toggleMenu()">Preview</a>
 </div>
 
