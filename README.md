@@ -71,7 +71,7 @@ footer{text-align:center;padding:24px 16px;color:#888;font-size:12px;border-top:
 </div>
 
 <section class="hero">
-<small>SEPANG • JDM • TRACK DAY</small>
+<small>MEETS • EVENTS • TRACK DAY</small>
 <h2>Automotive<br>Visuals</h2>
 <p>Capturing moments at car events</p>
 <div class="hero-btns">
