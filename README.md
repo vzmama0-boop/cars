@@ -88,7 +88,7 @@ footer{text-align:center;padding:24px 16px;color:#888;font-size:12px;border-top:
 <p>I enjoy car culture and created this platform to share automotive experiences and events with others who appreciate it.</p>
 <p>All shots by me unless stated.</p>
 </div>
-<img src="opr.jpg" alt="">
+<img src="kita.jpg" alt="">
 </div>
 </section>
 
