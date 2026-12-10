@@ -93,7 +93,7 @@
   <section class="hero">
     <small>✦ SEPANG • JDM • TRACK DAY • CAR EVENTS</small>
     <h2>Automotive<br>Visuals</h2>
-    <p>Capturing moments at car events — from Sepang to night meets.</p>
+    <p>Capturing moments at car events</p>
     <div class="hero-btns">
       <!-- HERO BUTTON PUN PERGI KE GALLERY SITE -->
       <a class="btn btn-light" href="https://vzmama0-boop.github.io/_/">View Gallery ↓</a>
@@ -118,10 +118,10 @@
     <h2>A Glimpse of My Gallery</h2>
     <!-- Klik mana-mana gambar pun pergi ke gallery site -->
     <div class="grid">
-      <a href="https://vzmama0-boop.github.io/_/"><img src="moto.jpg" alt="Car meet"><span><b> 【entity-MotoGP¦canonical_name=MotoGP】 / Sepang</b>Track Day • Sepang Circuit</span></a>
-      <a href="https://vzmama0-boop.github.io/_/"><img src="one.jpg" alt="Car meet"><span><b> 【entity-McLaren¦canonical_name=McLaren】 on Track</b>Supercar • Sepang</span></a>
-      <a href="https://vzmama0-boop.github.io/_/"><img src="【entity-f1¦canonical_name=F1】.jpg" alt="Details"><span><b> 【entity-F1¦canonical_name=F1】 / Open Wheel</b>Race Day • Sepang</span></a>
-      <a href="https://vzmama0-boop.github.io/_/"><img src="event.jpg" alt="Event"><span><b>Night Meet / JDM</b>Car Event • Malaysia</span></a>
+      <a href="https://vzmama0-boop.github.io/_/"><img src="moto.jpg" alt=""><span><b> </span></a>
+      <a href="https://vzmama0-boop.github.io/_/"><img src="one.jpg" alt="Car meet"><span><b></span></a>
+      <a href="https://vzmama0-boop.github.io/_/"><img src="f1.jpg" alt="Details"><span><b></b>
+      <a href="https://vzmama0-boop.github.io/_/"><img src="event.jpg" alt="Event"><span><b>
     </div>
     <div class="view-full">
       <a href="https://vzmama0-boop.github.io/_/">View Full Gallery →</a>
