@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -60,7 +60,6 @@ footer{text-align:center;padding:24px 16px;color:#888;font-size:12px;border-top:
 <button id="menuBtn" onclick="toggleMenu()">☰</button>
 </nav>
 <div class="mobile-menu" id="mobileMenu">
-<a href="#preview" onclick="toggleMenu()">Preview</a>
 <a href="https://vzmama0-boop.github.io/about/">About Me</a>
 </div>
 
