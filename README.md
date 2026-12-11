@@ -1,4 +1,4 @@
-
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -18,7 +18,7 @@ nav h1 span{color:#A0785A}
 .mobile-menu.open{display:block}
 .mobile-menu a{display:block;padding:16px 20px;border-bottom:1px solid #222}
 
-/* HERO - NI YANG AKU BETULKAN, TULISAN JADI JELAS */
+/* HERO - TULISAN JELAS */
 .hero{min-height:85vh;display:flex;flex-direction:column;justify-content:flex-end;padding:0 16px 36px;background:url('one.jpg') center/cover no-repeat;position:relative;overflow:hidden}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.55) 45%,rgba(0,0,0,.92) 100%)}
 .hero>*{position:relative;z-index:2}
@@ -40,13 +40,6 @@ nav h1 span{color:#A0785A}
 .hero-btns{display:flex;gap:10px;flex-wrap:wrap}
 .btn{padding:13px 22px;border-radius:999px;font-weight:700;font-size:14px}
 .btn-light{background:#EDE6DF;color:#111}
-.btn-ghost{border:1px solid #fff;color:#fff;background:rgba(0,0,0,.35)}
-
-.about{max-width:1100px;margin:auto;padding:40px 16px 10px;scroll-margin-top:70px}
-.about-card{background:#1a1a1a;border-radius:20px;overflow:hidden}
-.about-text{padding:26px}
-.about-text p{color:#bbb;margin-top:10px}
-.about-card img{width:100%;height:240px;object-fit:cover}
 .preview{max-width:1100px;margin:auto;padding:36px 16px;scroll-margin-top:70px}
 .preview h2{margin:6px 0 16px;font-size:28px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
@@ -63,11 +56,13 @@ footer{text-align:center;padding:24px 16px;color:#888;font-size:12px;border-top:
 <h1>Zema's <span>•</span></h1>
 <ul class="nav-links">
 <li><a href="#preview">Preview</a></li>
+<li><a href="https://vzmama0-boop.github.io/about/">About Me</a></li>
 </ul>
 <button id="menuBtn" onclick="toggleMenu()">☰</button>
 </nav>
 <div class="mobile-menu" id="mobileMenu">
 <a href="#preview" onclick="toggleMenu()">Preview</a>
+<a href="https://vzmama0-boop.github.io/about/">About Me</a>
 </div>
 
 <section class="hero">
@@ -76,18 +71,6 @@ footer{text-align:center;padding:24px 16px;color:#888;font-size:12px;border-top:
 <p>Capturing moments at car events</p>
 <div class="hero-btns">
 <a class="btn btn-light" href="#preview">Preview ↓</a>
-<a class="btn btn-ghost" href="#about">About Me</a>
-</div>
-</section>
-
-<section class="about" id="about">
-<div class="about-card">
-<div class="about-text" style="text-align:center;padding:32px 26px">
-<p style="color:#A0785A;font-size:12px;letter-spacing:3px"></p>
-<h2 style="margin-top:8px">Hi, I am Zema.</h2>
-<p>I enjoy car culture and created this platform to share automotive experiences and events with others who appreciate it.</p>
-<p>All shots by me unless stated.</p>
-</div>
 </div>
 </section>
 
