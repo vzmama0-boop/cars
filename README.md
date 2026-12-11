@@ -80,7 +80,7 @@ footer{text-align:center;padding:24px 16px;color:#888;font-size:12px;border-top:
   <a href="#preview" onclick="closeDrawer()">Preview</a>
   <a onclick="closeDrawer();openAbout()">About Me</a>
   <a href="https://vzmama0-boop.github.io/_/" onclick="closeDrawer()">View Full Gallery →</a>
-  <small>MEETS • EVENTS • TRACK DAY<br>© 2026 Zema</small>
+  <small>Built for the love of cars<br>© 2026 Zema</small>
 </div>
 
 <section class="hero">
