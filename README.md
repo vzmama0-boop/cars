@@ -83,7 +83,7 @@ footer{text-align:center;padding:24px 16px;color:#888;font-size:12px;border-top:
 <section class="about" id="about">
 <div class="about-card">
 <div class="about-text" style="text-align:center;padding:32px 26px">
-<p style="color:#A0785A;font-size:12px;letter-spacing:3px">ABOUT ME</p>
+<p style="color:#A0785A;font-size:12px;letter-spacing:3px"></p>
 <h2 style="margin-top:8px">Hi, I am Zema.</h2>
 <p>I enjoy car culture and created this platform to share automotive experiences and events with others who appreciate it.</p>
 <p>All shots by me unless stated.</p>
