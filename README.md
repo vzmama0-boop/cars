@@ -61,7 +61,6 @@ footer{text-align:center;padding:24px 16px;color:#888;font-size:12px;border-top:
 <button id="menuBtn" onclick="toggleMenu()">☰</button>
 </nav>
 <div class="mobile-menu" id="mobileMenu">
-<a href="#preview" onclick="toggleMenu()">Preview</a>
 <a onclick="toggleMenu();openAbout()">About Me</a>
 </div>
 
@@ -103,5 +102,4 @@ function openAbout(){document.getElementById('aboutModal').classList.add('open')
 function closeAbout(){document.getElementById('aboutModal').classList.remove('open');document.body.style.overflow=''}
 document.addEventListener('keydown',function(e){if(e.key==='Escape') closeAbout()})
 </script>
-</body>
-</html>
+
