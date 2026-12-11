@@ -55,7 +55,6 @@ footer{text-align:center;padding:24px 16px;color:#888;font-size:12px;border-top:
 <nav>
 <h1>Zema's <span>•</span></h1>
 <ul class="nav-links">
-<li><a href="#preview">Preview</a></li>
 <li><a href="https://vzmama0-boop.github.io/about/">About Me</a></li>
 </ul>
 <button id="menuBtn" onclick="toggleMenu()">☰</button>
