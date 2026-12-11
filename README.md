@@ -94,8 +94,7 @@ footer{text-align:center;padding:24px 16px;color:#888;font-size:12px;border-top:
     <button class="close" onclick="closeAbout()">&times;</button>
     <h2>About Me</h2>
     <p>Hi I am Zema. I enjoy car culture and created this platform to share automotive experiences and events with others who appreciate it.</p>
-    <p style="margin-top:12px;color:#A0785A;font-weight:700">MEETS • EVENTS • TRACK DAY</p>
-  </div>
+  
 </div>
 
 <script>
