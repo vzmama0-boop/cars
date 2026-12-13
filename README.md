@@ -7,52 +7,52 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',Arial,sans-serif}
 html{scroll-behavior:smooth}
-body{background:#0A0A0A;color:#fff;padding-top:65px}
+body{background:#0A0A0A;color:#fff;padding-top:60px}
 a{color:inherit;text-decoration:none}
 .chrome-text{
-  font-family:'Orbitron',sans-serif;font-weight:900;letter-spacing:2px;text-transform:uppercase;
+  font-family:'Orbitron',sans-serif;font-weight:700;letter-spacing:1px;text-transform:uppercase;
   background:linear-gradient(180deg,#FFFFFF 0%,#F2F2F2 18%,#C0C0C0 38%,#6E6E6E 50%,#E8E8E8 55%,#FFFFFF 68%,#8A8A8A 85%,#D9D9D9 100%);
   -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
 }
-h1,h2{font-family:'Orbitron',sans-serif;font-weight:900;letter-spacing:2px;text-transform:uppercase}
-nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:14px 16px;background:#0A0A0A;border-bottom:1px solid #222;height:65px}
-nav h1{font-size:20px}
+h1,h2{font-family:'Orbitron',sans-serif;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:12px 16px;background:#0A0A0A;border-bottom:1px solid #222;height:60px}
+nav h1{font-size:15px}
 .nav-links{display:flex;gap:18px;list-style:none;align-items:center;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase}
-#menuBtn{display:none;background:#fff;border:none;color:#000;font-size:22px;width:42px;height:42px;cursor:pointer;font-weight:900}
+#menuBtn{display:none;background:#fff;border:none;color:#000;font-size:20px;width:38px;height:38px;cursor:pointer;font-weight:900}
 .drawer-overlay{position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:60;display:none}
 .drawer-overlay.open{display:block}
 .drawer{position:fixed;top:0;right:0;z-index:70;width:280px;max-width:85vw;height:100dvh;background:#111;border-left:1px solid #222;transform:translateX(100%);transition:transform .3s ease;display:flex;flex-direction:column;padding:18px}
 .drawer.open{transform:translateX(0)}
 .drawer-top{display:flex;justify-content:space-between;align-items:center;padding-bottom:16px;border-bottom:1px solid #222}
-.drawer-top b{font-family:'Orbitron',sans-serif;font-size:20px;font-weight:900}
+.drawer-top b{font-family:'Orbitron',sans-serif;font-size:16px;font-weight:700}
 .drawer-close{background:none;border:1px solid #333;color:#fff;width:36px;height:36px;font-size:16px;cursor:pointer}
 .drawer a{display:block;padding:16px 6px;border-bottom:1px solid #222;font-size:13px;font-weight:800;letter-spacing:1px;text-transform:uppercase;cursor:pointer}
 .drawer small{margin-top:auto;color:#888;font-size:12px;padding-top:20px;line-height:1.8}
-.hero{min-height:calc(88vh - 65px);display:flex;flex-direction:column;justify-content:flex-end;padding:0 16px 36px;background:url('one.jpg') center/cover no-repeat;position:relative;overflow:hidden}
+.hero{min-height:calc(88vh - 60px);display:flex;flex-direction:column;justify-content:flex-end;padding:0 16px 36px;background:url('one.jpg') center/cover no-repeat;position:relative;overflow:hidden}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.55) 45%,rgba(0,0,0,.92) 100%)}
 .hero>*{position:relative;z-index:2}
-.hero small{letter-spacing:2px;color:#fff;font-weight:800;font-size:11px;background:rgba(0,0,0,.6);padding:8px 12px;display:inline-block;width:fit-content;text-transform:uppercase}
-.hero h2{font-size:42px;line-height:1.05;margin:14px 0 10px;color:#fff}
-.hero p{margin:0 0 16px;color:#fff;font-size:14px;font-weight:600;background:rgba(0,0,0,.55);padding:10px 12px;width:fit-content;max-width:100%}
+.hero small{letter-spacing:2px;color:#fff;font-weight:800;font-size:10px;background:rgba(0,0,0,.6);padding:8px 12px;display:inline-block;width:fit-content;text-transform:uppercase}
+.hero h2{font-size:28px;line-height:1.2;margin:14px 0 10px;color:#fff}
+.hero p{margin:0 0 16px;color:#fff;font-size:13px;font-weight:600;background:rgba(0,0,0,.55);padding:10px 12px;width:fit-content;max-width:100%}
 .hero-btns{display:flex;gap:10px;flex-wrap:wrap}
-.btn{padding:14px 24px;font-weight:800;font-size:13px;letter-spacing:1px;text-transform:uppercase;border-radius:0}
+.btn{padding:13px 22px;font-weight:800;font-size:12px;letter-spacing:1px;text-transform:uppercase;border-radius:0}
 .btn-light{background:#fff;color:#000}
-.preview{max-width:1100px;margin:auto;padding:36px 16px;scroll-margin-top:80px}
-.preview p{color:#888;font-size:12px;letter-spacing:3px;font-weight:800}
-.preview h2{font-size:28px;margin:6px 0 16px}
+.preview{max-width:1100px;margin:auto;padding:32px 16px;scroll-margin-top:80px}
+.preview p{color:#888;font-size:11px;letter-spacing:3px;font-weight:800}
+.preview h2{font-size:20px;margin:6px 0 16px;line-height:1.3}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
 .grid div{display:block;overflow:hidden;background:#111}
 .grid img{width:100%;height:auto;display:block}
 .view-full{margin-top:20px;text-align:center}
-.view-full a{display:inline-block;background:#fff;color:#000;padding:14px 28px;font-weight:800;font-size:13px;letter-spacing:1px;text-transform:uppercase}
+.view-full a{display:inline-block;background:#fff;color:#000;padding:13px 26px;font-weight:800;font-size:12px;letter-spacing:1px;text-transform:uppercase}
 footer{text-align:center;padding:24px 16px;color:#888;font-size:12px;border-top:1px solid #222;line-height:1.9}
 .modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:100;align-items:center;justify-content:center;padding:16px}
 .modal.open{display:flex}
 .modal-content{background:#111;border:1px solid #333;max-width:400px;width:100%;padding:25px;position:relative;border-radius:0}
-.modal-content h2{color:#fff;margin-bottom:10px;font-size:26px}
+.modal-content h2{color:#fff;margin-bottom:10px;font-size:20px}
 .modal-content p{font-size:14px;line-height:1.6;color:#ccc}
 .close{color:#fff;font-size:26px;position:absolute;top:8px;right:14px;cursor:pointer;line-height:1;background:none;border:none}
-@media(max-width:640px){.nav-links{display:none}#menuBtn{display:block}.hero-btns .btn{flex:1}.grid{grid-template-columns:1fr}.hero h2{font-size:34px}}
+@media(max-width:640px){.nav-links{display:none}#menuBtn{display:block}.hero-btns .btn{flex:1}.grid{grid-template-columns:1fr}.hero h2{font-size:26px}.preview h2{font-size:19px}}
 </style>
 </head>
 <body>
