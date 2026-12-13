@@ -11,7 +11,7 @@ body{background:#0A0A0A;color:#fff;padding-top:65px}
 a{color:inherit;text-decoration:none}
 .chrome-text{
   font-family:'Orbitron',sans-serif;font-weight:900;letter-spacing:2px;text-transform:uppercase;
-  background:linear-gradient(180deg,#FFFFFF 0%,#E8E8E8 20%,#9AA5B1 40%,#2B3A4A 50%,#C8D6E5 55%,#FFFFFF 70%,#7A8A9A 100%);
+  background:linear-gradient(180deg,#FFFFFF 0%,#F2F2F2 18%,#C0C0C0 38%,#6E6E6E 50%,#E8E8E8 55%,#FFFFFF 68%,#8A8A8A 85%,#D9D9D9 100%);
   -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
 }
 h1,h2{font-family:'Orbitron',sans-serif;font-weight:900;letter-spacing:2px;text-transform:uppercase}
