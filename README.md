@@ -1,4 +1,3 @@
-
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -7,28 +6,28 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
 html{scroll-behavior:smooth}
-:root{--black:#0F0F0F;--brown:#6B4F3F;--soft-brown:#A0785A;--off-white:#EDE6DF}
+:root{--black:#171110;--brown:#2A1D17;--soft-brown:#A99A8D;--off-white:#EDE6DF}
 body{background:var(--black);color:var(--off-white);padding-top:65px}
 a{color:inherit;text-decoration:none}
 
 /* NAV - FIXED, SENTIASA ADA WALAUPUN SCROLL */
-nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:14px 16px;background:rgba(15,15,15,.95);backdrop-filter:blur(10px);border-bottom:1px solid #333;height:65px}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:14px 16px;background:rgba(23,17,16,.95);backdrop-filter:blur(10px);border-bottom:1px solid #2E211B;height:65px}
 nav h1{font-size:19px}
 nav h1 span{color:var(--soft-brown)}
 .nav-links{display:flex;gap:18px;list-style:none;align-items:center;font-size:14px}
 .nav-links a{cursor:pointer}
-#menuBtn{display:none;background:none;border:1px solid #444;color:#fff;font-size:22px;width:42px;height:42px;border-radius:10px;cursor:pointer}
+#menuBtn{display:none;background:none;border:1px solid #3A2A21;color:#fff;font-size:22px;width:42px;height:42px;border-radius:10px;cursor:pointer}
 
 /* DRAWER - SLIDE DARI TEPI KANAN */
 .drawer-overlay{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:60;display:none}
 .drawer-overlay.open{display:block}
-.drawer{position:fixed;top:0;right:0;z-index:70;width:280px;max-width:85vw;height:100dvh;background:#161616;border-left:1px solid #333;transform:translateX(100%);transition:transform .3s ease;display:flex;flex-direction:column;padding:18px}
+.drawer{position:fixed;top:0;right:0;z-index:70;width:280px;max-width:85vw;height:100dvh;background:#1E1511;border-left:1px solid #2E211B;transform:translateX(100%);transition:transform .3s ease;display:flex;flex-direction:column;padding:18px}
 .drawer.open{transform:translateX(0)}
-.drawer-top{display:flex;justify-content:space-between;align-items:center;padding-bottom:16px;border-bottom:1px solid #222}
+.drawer-top{display:flex;justify-content:space-between;align-items:center;padding-bottom:16px;border-bottom:1px solid #241A15}
 .drawer-top b{font-size:18px}
-.drawer-close{background:none;border:1px solid #444;color:#fff;width:36px;height:36px;border-radius:50%;font-size:16px;cursor:pointer}
-.drawer a{display:block;padding:16px 6px;border-bottom:1px solid #222;font-size:16px;cursor:pointer}
-.drawer small{margin-top:auto;color:#888;font-size:12px;padding-top:20px}
+.drawer-close{background:none;border:1px solid #3A2A21;color:#fff;width:36px;height:36px;border-radius:50%;font-size:16px;cursor:pointer}
+.drawer a{display:block;padding:16px 6px;border-bottom:1px solid #241A15;font-size:16px;cursor:pointer}
+.drawer small{margin-top:auto;color:#A99A8D;font-size:12px;padding-top:20px}
 
 /* HERO - TULISAN JELAS */
 .hero{min-height:calc(85vh - 65px);display:flex;flex-direction:column;justify-content:flex-end;padding:0 16px 36px;background:url('one.jpg') center/cover no-repeat;position:relative;overflow:hidden}
@@ -43,16 +42,16 @@ nav h1 span{color:var(--soft-brown)}
 .preview{max-width:1100px;margin:auto;padding:36px 16px;scroll-margin-top:80px}
 .preview h2{margin:6px 0 16px;font-size:28px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.grid div{display:block;border-radius:16px;overflow:hidden;background:#1a1a1a;aspect-ratio:4/3}
+.grid div{display:block;border-radius:16px;overflow:hidden;background:#1E1511;aspect-ratio:4/3}
 .grid img{width:100%;height:100%;object-fit:cover}
 .view-full{margin-top:16px;text-align:center}
 .view-full a{display:inline-block;background:var(--off-white);color:#111;padding:14px 28px;border-radius:999px;font-weight:800}
-footer{text-align:center;padding:24px 16px;color:#888;font-size:12px;border-top:1px solid #333}
+footer{text-align:center;padding:24px 16px;color:#A99A8D;font-size:12px;border-top:1px solid #2E211B}
 
 /* MODAL - IKUT DESIGN KAU, CUMA AKU KEMASKAN */
-.modal{display:none;position:fixed;inset:0;background:rgba(15,15,15,.95);z-index:100;align-items:center;justify-content:center;padding:16px}
+.modal{display:none;position:fixed;inset:0;background:rgba(23,17,16,.95);z-index:100;align-items:center;justify-content:center;padding:16px}
 .modal.open{display:flex}
-.modal-content{background:var(--black);border:1px solid var(--soft-brown);max-width:400px;width:100%;padding:25px;position:relative;border-radius:16px}
+.modal-content{background:var(--black);border:1px solid #3A2A21;max-width:400px;width:100%;padding:25px;position:relative;border-radius:16px}
 .modal-content h2{color:var(--soft-brown);margin-bottom:10px;letter-spacing:2px}
 .modal-content p{font-size:14px;opacity:.9;line-height:1.6}
 .close{color:var(--soft-brown);font-size:26px;position:absolute;top:8px;right:14px;cursor:pointer;line-height:1;background:none;border:none}
@@ -74,7 +73,7 @@ footer{text-align:center;padding:24px 16px;color:#888;font-size:12px;border-top:
 <div class="drawer-overlay" id="drawerOverlay" onclick="closeDrawer()"></div>
 <div class="drawer" id="drawer">
   <div class="drawer-top">
-    <b>Zema's <span style="color:#A0785A">•</span></b>
+    <b>Zema's <span style="color:#A99A8D">•</span></b>
     <button class="drawer-close" onclick="closeDrawer()">✕</button>
   </div>
   <a href="#preview" onclick="closeDrawer()">Preview</a>
@@ -93,7 +92,7 @@ footer{text-align:center;padding:24px 16px;color:#888;font-size:12px;border-top:
 </section>
 
 <section class="preview" id="preview">
-<p style="color:#A0785A;font-size:12px;letter-spacing:3px">PREVIEW</p>
+<p style="color:#A99A8D;font-size:12px;letter-spacing:3px">PREVIEW</p>
 <h2>A Glimpse of My Gallery</h2>
 <div class="grid">
 <div><img src="moto.jpg" alt=""></div>
